@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-04-02",
+  "student": {
+    "name": "Lukesh Oli",
+    "roll_no": 20,
+    "chapter": "6.7 — Data Pipeline"
+  },
+  "kpis": {
+    "Total Revenue":      "$46,299.14",
+    "Total Units Sold":   86,
+    "Total Transactions": 15,
+    "Avg Order Value":    "$3,086.61",
+    "Best Month":         "Feb 2024",
+    "Best Product":       "Phone",
+    "Best Region":        "North"
+  },
+  "monthly": {
+    "Jan 2024": { "revenue": 9899.82,  "units": 18, "transactions": 4 },
+    "Feb 2024": { "revenue": 14299.73, "units": 27, "transactions": 4 },
+    "Mar 2024": { "revenue": 10999.81, "units": 19, "transactions": 4 },
+    "Apr 2024": { "revenue": 11099.78, "units": 22, "transactions": 3 }
+  },
+  "by_product": {
+    "Laptop": { "revenue": 16999.83, "units": 17 },
+    "Phone":  { "revenue": 21499.57, "units": 43 },
+    "Tablet": { "revenue":  7799.74, "units": 26 }
+  },
+  "by_region": {
+    "North": { "revenue": 14199.78, "units": 22 },
+    "South": { "revenue": 12799.78, "units": 22 },
+    "East":  { "revenue": 11299.80, "units": 20 },
+    "West":  { "revenue":  7999.78, "units": 22 }
+  }
+}
